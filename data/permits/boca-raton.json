@@ -1,7 +1,7 @@
 {
   "county": "Boca Raton",
   "slug": "boca-raton",
-  "generated": "2026-11-28T07:37:52Z",
+  "generated": "2026-11-29T07:38:07Z",
   "source": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "portalUrl": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov 'Boca eHub' \u2014 no contractor/valuation in public API)",
@@ -25,6 +25,44 @@
         "finalDate": null,
         "expirationDate": "2027-04-19",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/6d00a231-bd8e-4356-9b77-9458332f6a3b"
+      }
+    ],
+    "06434729050030013": [
+      {
+        "permitNumber": "BPR-2026-03221",
+        "parcelId": "06434729050030013",
+        "address": "890 E Camino Real    Boca Raton FL 33432",
+        "city": "Boca Raton",
+        "type": "Swimming Pool/Spa/Fountain - Building (Residential)",
+        "subtype": "Swimming Pool/Spa",
+        "description": "New spa construction with deck renovation",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-28",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/115a41c4-0292-4f5a-9b36-0cbaafba94a8"
+      },
+      {
+        "permitNumber": "BPM-2026-02152",
+        "parcelId": "06434729050030013",
+        "address": "890 E Camino Real    Boca Raton FL 33432",
+        "city": "Boca Raton",
+        "type": "Fence/ Site Wall Multifamily",
+        "subtype": "Fence/Wall/ Gate",
+        "description": "Supply and install approximately 114 SQFT of fence and 2 gates 6' high",
+        "status": "Withdrawn",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-08-12",
+        "issuedDate": null,
+        "finalDate": "2026-10-08",
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/0c4cae92-8e3a-4b5c-b555-fc7c2da40580"
       }
     ],
     "06434707060000656": [
@@ -34437,24 +34475,6 @@
         "finalDate": null,
         "expirationDate": "2027-04-25",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/78b7b457-3cf5-4bac-8af9-ff61a38a1486"
-      },
-      {
-        "permitNumber": "BPR-2026-02180",
-        "parcelId": "06424704110000130",
-        "address": "3575 NW Clubside Cir   Boca Raton FL 33496",
-        "city": "Boca Raton",
-        "type": "Addition/Interior and/or Exterior Alteration - Building (Residential)",
-        "subtype": "Addition Int And/ Or Ext Alteration",
-        "description": "Build covered patio addition with BBQ per plan, ",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-12",
-        "issuedDate": "2026-10-21",
-        "finalDate": null,
-        "expirationDate": "2027-05-10",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/af98e080-a240-4363-877f-622f32bda00f"
       }
     ],
     "06434720280000070": [
@@ -73541,26 +73561,6 @@
         "finalDate": "2026-08-13",
         "expirationDate": null,
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/1ecaee2e-91ad-41b9-a697-49a195c1eae1"
-      }
-    ],
-    "06434729050030013": [
-      {
-        "permitNumber": "BPM-2026-02152",
-        "parcelId": "06434729050030013",
-        "address": "890 E Camino Real    Boca Raton FL 33432",
-        "city": "Boca Raton",
-        "type": "Fence/ Site Wall Multifamily",
-        "subtype": "Fence/Wall/ Gate",
-        "description": "Supply and install approximately 114 SQFT of fence and 2 gates 6' high",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-12",
-        "issuedDate": null,
-        "finalDate": "2026-10-08",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/0c4cae92-8e3a-4b5c-b555-fc7c2da40580"
       }
     ],
     "0643473213": [
