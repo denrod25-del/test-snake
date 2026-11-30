@@ -1,7 +1,7 @@
 {
   "county": "Boca Raton",
   "slug": "boca-raton",
-  "generated": "2026-11-29T07:38:07Z",
+  "generated": "2026-11-30T07:40:37Z",
   "source": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "portalUrl": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov 'Boca eHub' \u2014 no contractor/valuation in public API)",
@@ -25,6 +25,142 @@
         "finalDate": null,
         "expirationDate": "2027-04-19",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/6d00a231-bd8e-4356-9b77-9458332f6a3b"
+      }
+    ],
+    "06424724020090200": [
+      {
+        "permitNumber": "BPQ-2026-02839",
+        "parcelId": "06424724020090200",
+        "address": "1214 NW 4th St   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Re-Roof - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
+        "subtype": "Re-roof ",
+        "description": "RE-ROOF SHINGLES",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-29",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/503eff11-ece7-490e-9173-cd077afa2467"
+      }
+    ],
+    "06424723090100160": [
+      {
+        "permitNumber": "BPR-2026-03223",
+        "parcelId": "06424723090100160",
+        "address": "2039  Denny Ct   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Screen Enclosure - Building (Residential)",
+        "subtype": "Screen enclosure",
+        "description": "install screen enclosure going back in same footprint, like for like",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-29",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/a81e97b2-5a01-4d19-b22b-94ec9148af39"
+      },
+      {
+        "permitNumber": "BPC-2026-02264",
+        "parcelId": "06424723090100160",
+        "address": "2039  Denny Ct   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Screen/ Enclosure",
+        "subtype": "Screen enclosure",
+        "description": "install pool enclosure in same footprint like for like",
+        "status": "Withdrawn",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-23",
+        "issuedDate": null,
+        "finalDate": "2026-11-24",
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/2ede082e-cf18-4483-9a1f-7ddc369c5433"
+      },
+      {
+        "permitNumber": "BPR-2026-03188",
+        "parcelId": "06424723090100160",
+        "address": "2039  Denny Ct   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Screen Enclosure - Building (Residential)",
+        "subtype": "Screen enclosure",
+        "description": "install pool enclosure in the same footprint like for like",
+        "status": "Withdrawn",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-21",
+        "issuedDate": null,
+        "finalDate": "2026-11-23",
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/9e74a85a-876a-4002-86d4-f707ce6db29c"
+      }
+    ],
+    "06424703050000320": [
+      {
+        "permitNumber": "BPQ-2026-02838",
+        "parcelId": "06424703050000320",
+        "address": "3410 NW 51st Pl   Boca Raton FL 33496",
+        "city": "Boca Raton",
+        "type": "Window/Door/Shutter - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
+        "subtype": "Window/ door/ shutter ",
+        "description": "replace 1 garage door 16x7",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-29",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/56353eef-c401-476f-9cc5-b2fc4e0ffbc1"
+      }
+    ],
+    "06434719010060030": [
+      {
+        "permitNumber": "BPQ-2026-02837",
+        "parcelId": "06434719010060030",
+        "address": "760 NW 4th Ct   Boca Raton FL 33432",
+        "city": "Boca Raton",
+        "type": "Window/Door/Shutter - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
+        "subtype": "Window/ door/ shutter ",
+        "description": "replace 1 garage door 16x7",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-29",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/9203a633-436c-4874-aa34-3aa87929669f"
+      }
+    ],
+    "06424723040020340": [
+      {
+        "permitNumber": "BPR-2026-03222",
+        "parcelId": "06424723040020340",
+        "address": "1938 S Conference Dr   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Driveway/Sidewalk - Building (Residential)",
+        "subtype": "Driveway/Sidewalk",
+        "description": "Replace existing brick paver driveway and walkway with concrete and decorative basalt strips. Maintain existing driveway footprint and square off entrance walkway.",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-29",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/514e60c8-45ab-45ee-8bad-566b038bb2fa"
       }
     ],
     "06434729050030013": [
@@ -5135,44 +5271,6 @@
         "finalDate": null,
         "expirationDate": null,
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/2216cc63-d5d6-4197-be3f-dc26a5bfd206"
-      }
-    ],
-    "06424723090100160": [
-      {
-        "permitNumber": "BPC-2026-02264",
-        "parcelId": "06424723090100160",
-        "address": "2039  Denny Ct   Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Screen/ Enclosure",
-        "subtype": "Screen enclosure",
-        "description": "install pool enclosure in same footprint like for like",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-11-23",
-        "issuedDate": null,
-        "finalDate": "2026-11-24",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/2ede082e-cf18-4483-9a1f-7ddc369c5433"
-      },
-      {
-        "permitNumber": "BPR-2026-03188",
-        "parcelId": "06424723090100160",
-        "address": "2039  Denny Ct   Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Screen Enclosure - Building (Residential)",
-        "subtype": "Screen enclosure",
-        "description": "install pool enclosure in the same footprint like for like",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-11-21",
-        "issuedDate": null,
-        "finalDate": "2026-11-23",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/9e74a85a-876a-4002-86d4-f707ce6db29c"
       }
     ],
     "06424722120020580": [
@@ -22092,7 +22190,7 @@
         "type": "Mechanical HVAC - Building (Residential)",
         "subtype": "Mechanical HVAC Int/Ext",
         "description": "Install mini split in the master bedroom",
-        "status": "In Review",
+        "status": "Resubmit Requested",
         "applicantName": null,
         "contractor": null,
         "valuation": null,
@@ -22963,24 +23061,6 @@
         "finalDate": null,
         "expirationDate": "2027-05-22",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/27576335-e1ed-4450-b7ea-26b194f73bc4"
-      },
-      {
-        "permitNumber": "BPR-2026-02181",
-        "parcelId": "06424702020020040",
-        "address": "2250 NW 59th St   Boca Raton FL 33496",
-        "city": "Boca Raton",
-        "type": "Interior Renovation/ Alteration Residential - Building (Residential)",
-        "subtype": "Interior Only Alteration",
-        "description": "INTERIOR RENOVATION SEE SCOPE OF WORK",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-12",
-        "issuedDate": "2026-11-24",
-        "finalDate": null,
-        "expirationDate": "2027-05-23",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/808c56ef-f2c1-4af5-a602-8296434877b9"
       }
     ],
     "06424704190000300": [
@@ -24349,24 +24429,6 @@
         "finalDate": "2026-11-17",
         "expirationDate": "2027-05-17",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/fab98741-6f7f-4f53-aca9-e57565855918"
-      },
-      {
-        "permitNumber": "000371-2026",
-        "parcelId": "06424701110020010",
-        "address": "6600 N Military Trl Boca Raton FL 33496",
-        "city": "Boca Raton",
-        "type": "Trade Permits - Natural and LP Gas",
-        "subtype": "Natural and LP Gas",
-        "description": "New Lap Pool for Equinox Gym",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-12",
-        "issuedDate": "2026-08-12",
-        "finalDate": null,
-        "expirationDate": "2027-02-08",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/af32e384-4b7c-4ba5-aa0a-e1e57c5f5305"
       }
     ],
     "06424711020002920": [
@@ -35244,7 +35306,7 @@
         "type": "New Single Family Detached - Building (Residential)",
         "subtype": "New Single Family Detached",
         "description": "A TWO-STORY SINGLE-FAMILY RESIDENCE ON A 10,018 SF LOT AT\n1131 SW 15TH STREET, BOCA RATON, FL. THE 5,608 SQUARE-FOOT HOME (4,192 SF UNDER AIR) WILL FEATURE 3\nBEDROOMS 4 BATHROOMS, SITTING ROOM, HOME OFFICE, A POWDER ROOM, 2-CAR GARAGE.",
-        "status": "In Review",
+        "status": "Resubmit Requested",
         "applicantName": null,
         "contractor": null,
         "valuation": null,
@@ -48613,24 +48675,6 @@
         "finalDate": null,
         "expirationDate": "2027-04-06",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/50b2d0c6-f7de-4561-8ea9-fbde60f81ceb"
-      },
-      {
-        "permitNumber": "BPM-2026-02140",
-        "parcelId": "06434729700003030",
-        "address": "210 SE Mizner Blvd  303 Unit: 303 Boca Raton FL 33432",
-        "city": "Boca Raton",
-        "type": "Plumbing/ Piping/ Plumbing Fixtures Multifamily",
-        "subtype": "Plumbing Piping/ Fixtures",
-        "description": "Water Filtration Install On Main Water Line",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-12",
-        "issuedDate": "2026-08-14",
-        "finalDate": null,
-        "expirationDate": "2027-02-10",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/ed9db7c3-5c64-4e56-bd6d-4da085735034"
       }
     ],
     "06424725040300040": [
@@ -73961,46 +74005,6 @@
         "finalDate": null,
         "expirationDate": "2027-02-22",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/b71683dd-70ed-4236-89a9-a21b7ec647d4"
-      }
-    ],
-    "06424722210290020": [
-      {
-        "permitNumber": "BPM-2026-02141",
-        "parcelId": "06424722210290020",
-        "address": "6536  Las Flores Dr   Boca Raton FL 33433",
-        "city": "Boca Raton",
-        "type": "Windows, Doors, Garage Doors, Shutters Multifamily",
-        "subtype": "Window/ door/ shutter ",
-        "description": "Renewal Windows and doors",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-12",
-        "issuedDate": null,
-        "finalDate": "2026-08-12",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/df988735-cda0-410e-8db7-7a1c1d507916"
-      }
-    ],
-    "06424725270690010": [
-      {
-        "permitNumber": "BPQ-2026-01921",
-        "parcelId": "06424725270690010",
-        "address": "1423 SW 13th St   Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Window/Door/Shutter - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
-        "subtype": "Window/ door/ shutter ",
-        "description": "REMOVE AND REPLACE 4 DOORS AND  12 WINDOWS IMPACT LIKE FOR LIKE.",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-12",
-        "issuedDate": "2026-10-08",
-        "finalDate": null,
-        "expirationDate": "2027-04-06",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/866cac96-373c-493f-92dd-fa1cdd0e8dec"
       }
     ]
   }
