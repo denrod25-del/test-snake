@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T07:54:55Z",
+  "generated": "2026-12-02T07:55:34Z",
   "salesGenerated": "2026-11-30T06:56:12Z",
   "featuredSlugs": [
     "palm-beach",
@@ -13,10 +13,10 @@
       "slug": "alachua",
       "region": "North Central",
       "nextSale": {
-        "date": "2026-12-01",
-        "label": "December 1, 2026",
-        "shortLabel": "Dec 1",
-        "count": 2,
+        "date": "2026-12-08",
+        "label": "December 8, 2026",
+        "shortLabel": "Dec 8",
+        "count": 3,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -42,13 +42,7 @@
       "county": "Bay",
       "slug": "bay",
       "region": "Northwest",
-      "nextSale": {
-        "date": "2026-12-01",
-        "label": "December 1, 2026",
-        "shortLabel": "Dec 1",
-        "count": 6,
-        "source": "scraper"
-      },
+      "nextSale": null,
       "surplusPortal": true,
       "surplusUrl": "https://bay.realtaxdeed.com/",
       "permits": {
@@ -493,10 +487,10 @@
       "slug": "lee",
       "region": "Southwest",
       "nextSale": {
-        "date": "2026-12-01",
-        "label": "December 1, 2026",
-        "shortLabel": "Dec 1",
-        "count": 32,
+        "date": "2026-12-08",
+        "label": "December 8, 2026",
+        "shortLabel": "Dec 8",
+        "count": 6,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -931,10 +925,10 @@
       "slug": "volusia",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-01",
-        "label": "December 1, 2026",
-        "shortLabel": "Dec 1",
-        "count": 17,
+        "date": "2026-12-08",
+        "label": "December 8, 2026",
+        "shortLabel": "Dec 8",
+        "count": 7,
         "source": "scraper"
       },
       "surplusPortal": true,
