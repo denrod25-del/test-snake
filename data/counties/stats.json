@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T07:55:34Z",
+  "generated": "2026-12-03T07:55:25Z",
   "salesGenerated": "2026-11-30T06:56:12Z",
   "featuredSlugs": [
     "palm-beach",
@@ -145,10 +145,10 @@
       "slug": "clay",
       "region": "Northeast",
       "nextSale": {
-        "date": "2026-12-02",
-        "label": "December 2, 2026",
-        "shortLabel": "Dec 2",
-        "count": 3,
+        "date": "2027-01-13",
+        "label": "January 13, 2027",
+        "shortLabel": "Jan 13",
+        "count": 2,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -229,10 +229,10 @@
       "slug": "escambia",
       "region": "Northwest",
       "nextSale": {
-        "date": "2026-12-02",
-        "label": "December 2, 2026",
-        "shortLabel": "Dec 2",
-        "count": 11,
+        "date": "2027-01-06",
+        "label": "January 6, 2027",
+        "shortLabel": "Jan 6",
+        "count": 33,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -361,10 +361,10 @@
       "slug": "hernando",
       "region": "Tampa Bay",
       "nextSale": {
-        "date": "2026-12-02",
-        "label": "December 2, 2026",
-        "shortLabel": "Dec 2",
-        "count": 1,
+        "date": "2026-12-09",
+        "label": "December 9, 2026",
+        "shortLabel": "Dec 9",
+        "count": 9,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -379,10 +379,10 @@
       "slug": "highlands",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-02",
-        "label": "December 2, 2026",
-        "shortLabel": "Dec 2",
-        "count": 28,
+        "date": "2026-12-09",
+        "label": "December 9, 2026",
+        "shortLabel": "Dec 9",
+        "count": 29,
         "source": "scraper"
       },
       "surplusPortal": false,
@@ -787,10 +787,10 @@
       "slug": "putnam",
       "region": "Northeast",
       "nextSale": {
-        "date": "2026-12-02",
-        "label": "December 2, 2026",
-        "shortLabel": "Dec 2",
-        "count": 86,
+        "date": "2026-12-16",
+        "label": "December 16, 2026",
+        "shortLabel": "Dec 16",
+        "count": 34,
         "source": "scraper"
       },
       "surplusPortal": false,
