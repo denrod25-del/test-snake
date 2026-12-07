@@ -1,12 +1,128 @@
 {
   "county": "Jupiter",
   "slug": "jupiter",
-  "generated": "2026-12-06T07:47:12Z",
+  "generated": "2026-12-07T07:49:29Z",
   "source": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "portalUrl": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov self-hosted; tenant JupiterFLProd)",
   "permitCount": 4000,
   "permitsByParcel": {
+    "30424110020001770": [
+      {
+        "permitNumber": "26-099461-AC",
+        "parcelId": "30424110020001770",
+        "address": "150  PINEWOOD CT  JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "A/C Changeout",
+        "subtype": "Change Out",
+        "description": "split system change out",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-06",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/cab975ea-1997-403d-aa3a-d4dd3345ba2e"
+      }
+    ],
+    "30424112160000320": [
+      {
+        "permitNumber": "26-010107-ROOF-R",
+        "parcelId": "30424112160000320",
+        "address": "121  VIA CASTILLA   JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Re-roof",
+        "subtype": "Roof - Residential - Re-Roof",
+        "description": "Re-Roof, Replace existing concrete tile roof with new concrete tile roof.",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-06",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/b0d09737-e00b-48a3-a1df-6c2d2227e9ac"
+      }
+    ],
+    "30424112020020120": [
+      {
+        "permitNumber": "26-099460-BLDR",
+        "parcelId": "30424112020020120",
+        "address": "606  OAK TER  JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Windows, Doors, Garage Doors",
+        "subtype": "Windows, Doors, Garage Doors",
+        "description": "Replace existing Cabana Door with Impacted Rated Door",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-06",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/3dbdaedf-5283-4f0b-9000-40034d4f032d"
+      },
+      {
+        "permitNumber": "26-098673-ELECR-R",
+        "parcelId": "30424112020020120",
+        "address": "606  OAK TER  JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Electrical",
+        "subtype": "Electrical",
+        "description": "Add power to EV Charger",
+        "status": "70 - Issued",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-10-20",
+        "issuedDate": "2026-10-28",
+        "finalDate": null,
+        "expirationDate": "2027-05-10",
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/7d43b1d7-c029-4ef9-8bd7-1ce83f412119"
+      },
+      {
+        "permitNumber": "26-097596-ELECR-R",
+        "parcelId": "30424112020020120",
+        "address": "606  OAK TER  JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Electrical",
+        "subtype": "Electrical",
+        "description": "Upgrading to 400a meter main combo. Replace existing 150a pnale to 200a panel. Install Instahot",
+        "status": "99 - Closed - JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-08-27",
+        "issuedDate": "2026-09-08",
+        "finalDate": "2026-10-16",
+        "expirationDate": "2027-04-12",
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/be85d14d-c535-416e-a8d5-87e86bc7bd0b"
+      }
+    ],
+    "30424103260200040": [
+      {
+        "permitNumber": "26-099459-BLDR",
+        "parcelId": "30424103260200040",
+        "address": "126  WOODEN MILL TER  JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Windows, Doors, Garage Doors",
+        "subtype": "Windows, Doors, Garage Doors",
+        "description": "Remove existing windows and doors, replace with impact rated products",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-06",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/171e6f49-3e0c-423f-88e1-5fdde2bd8b5a"
+      }
+    ],
     "30424115020003100": [
       {
         "permitNumber": "26-099458-MECHR",
@@ -23553,24 +23669,6 @@
         "finalDate": null,
         "expirationDate": "2027-01-24",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/023da60e-9c3b-4feb-a9bf-d40b39956c36"
-      },
-      {
-        "permitNumber": "26-095809-COMM",
-        "parcelId": "30424101000003100",
-        "address": "700  DOUGLAS DR  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Alteration",
-        "subtype": "Alteration",
-        "description": "replace playground equipment, add shade structures and new surfacing- Daily Park Playground",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-17",
-        "issuedDate": "2026-07-21",
-        "finalDate": null,
-        "expirationDate": "2027-06-02",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/5b01d0f3-bc37-40e9-8276-c3bf12b2ca3f"
       }
     ],
     "30424110020001250": [
@@ -24131,44 +24229,6 @@
         "finalDate": "2026-10-28",
         "expirationDate": "2027-04-20",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/2badad13-8972-4ec1-bba2-32b01c1c5b11"
-      }
-    ],
-    "30424112020020120": [
-      {
-        "permitNumber": "26-098673-ELECR-R",
-        "parcelId": "30424112020020120",
-        "address": "606  OAK TER  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Electrical",
-        "subtype": "Electrical",
-        "description": "Add power to EV Charger",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-10-20",
-        "issuedDate": "2026-10-28",
-        "finalDate": null,
-        "expirationDate": "2027-05-10",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/7d43b1d7-c029-4ef9-8bd7-1ce83f412119"
-      },
-      {
-        "permitNumber": "26-097596-ELECR-R",
-        "parcelId": "30424112020020120",
-        "address": "606  OAK TER  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Electrical",
-        "subtype": "Electrical",
-        "description": "Upgrading to 400a meter main combo. Replace existing 150a pnale to 200a panel. Install Instahot",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-27",
-        "issuedDate": "2026-09-08",
-        "finalDate": "2026-10-16",
-        "expirationDate": "2027-04-12",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/be85d14d-c535-416e-a8d5-87e86bc7bd0b"
       }
     ],
     "30434108130000161": [
@@ -75745,24 +75805,6 @@
         "finalDate": "2026-08-31",
         "expirationDate": "2027-02-23",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/a7c33335-b4c4-46c3-841c-553617cf2b78"
-      },
-      {
-        "permitNumber": "26-095808-BLDR",
-        "parcelId": "30424110330044015",
-        "address": "401  MUIRFIELD CT  Unit: E JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Windows, Doors, Garage Doors",
-        "subtype": "Windows, Doors, Garage Doors",
-        "description": "replace 2 windows\n\nCancelled - Invalid Permit Type SEE 26-095868-COMM",
-        "status": "99 - Closed - Cancelled",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-17",
-        "issuedDate": null,
-        "finalDate": "2026-06-18",
-        "expirationDate": null,
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/5796cddd-2fa8-4317-88cb-85a038e2966c"
       }
     ],
     "30424111070000111": [
@@ -76581,46 +76623,6 @@
         "finalDate": "2026-07-06",
         "expirationDate": "2026-12-29",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/c8b050ae-03d9-4af0-86ce-451a6fc0d927"
-      }
-    ],
-    "30424113120000030": [
-      {
-        "permitNumber": "26-095807-ROOF-C",
-        "parcelId": "30424113120000030",
-        "address": "3655  MILITARY TRL  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Re-Roof",
-        "subtype": "Roof - Commercial - Re-Roof",
-        "description": "Reroof flat roof section only with single ply mechanically fastened 60 mil TPO",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-17",
-        "issuedDate": "2026-06-30",
-        "finalDate": "2026-08-12",
-        "expirationDate": "2027-02-01",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/a311e93d-20a8-4bde-b9e6-c3a1736eb3cd"
-      }
-    ],
-    "30424124090001880": [
-      {
-        "permitNumber": "26-095806-PLUMR",
-        "parcelId": "30424124090001880",
-        "address": "234  JUNIPER WAY  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Plumbing",
-        "subtype": "Plumbing",
-        "description": "Replacing backflow device",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-17",
-        "issuedDate": "2026-06-30",
-        "finalDate": "2026-07-08",
-        "expirationDate": "2027-01-04",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/90e057bd-d482-42cb-acf6-691f3d8be9c3"
       }
     ]
   }
