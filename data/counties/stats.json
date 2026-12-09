@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T07:46:43Z",
+  "generated": "2026-12-09T07:51:08Z",
   "salesGenerated": "2026-12-07T06:55:18Z",
   "featuredSlugs": [
     "palm-beach",
@@ -13,10 +13,10 @@
       "slug": "alachua",
       "region": "North Central",
       "nextSale": {
-        "date": "2026-12-08",
-        "label": "December 8, 2026",
-        "shortLabel": "Dec 8",
-        "count": 3,
+        "date": "2026-12-15",
+        "label": "December 15, 2026",
+        "shortLabel": "Dec 15",
+        "count": 2,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -108,13 +108,7 @@
       "county": "Charlotte",
       "slug": "charlotte",
       "region": "Southwest",
-      "nextSale": {
-        "date": "2026-12-08",
-        "label": "December 8, 2026",
-        "shortLabel": "Dec 8",
-        "count": 22,
-        "source": "scraper"
-      },
+      "nextSale": null,
       "surplusPortal": true,
       "surplusUrl": "https://taxdeeds.charlotteclerk.com/TaxDeed/Surplus",
       "permits": {
@@ -487,10 +481,10 @@
       "slug": "lee",
       "region": "Southwest",
       "nextSale": {
-        "date": "2026-12-08",
-        "label": "December 8, 2026",
-        "shortLabel": "Dec 8",
-        "count": 4,
+        "date": "2026-12-15",
+        "label": "December 15, 2026",
+        "shortLabel": "Dec 15",
+        "count": 5,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -925,10 +919,10 @@
       "slug": "volusia",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-08",
-        "label": "December 8, 2026",
-        "shortLabel": "Dec 8",
-        "count": 6,
+        "date": "2026-12-15",
+        "label": "December 15, 2026",
+        "shortLabel": "Dec 15",
+        "count": 1,
         "source": "scraper"
       },
       "surplusPortal": true,
