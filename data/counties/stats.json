@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T07:51:08Z",
+  "generated": "2026-12-10T07:42:52Z",
   "salesGenerated": "2026-12-07T06:55:18Z",
   "featuredSlugs": [
     "palm-beach",
@@ -354,13 +354,7 @@
       "county": "Hernando",
       "slug": "hernando",
       "region": "Tampa Bay",
-      "nextSale": {
-        "date": "2026-12-09",
-        "label": "December 9, 2026",
-        "shortLabel": "Dec 9",
-        "count": 9,
-        "source": "scraper"
-      },
+      "nextSale": null,
       "surplusPortal": true,
       "surplusUrl": "https://hernandoclerk.com/additional-services/tax-deeds/",
       "permits": {
@@ -373,10 +367,10 @@
       "slug": "highlands",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-09",
-        "label": "December 9, 2026",
-        "shortLabel": "Dec 9",
-        "count": 29,
+        "date": "2026-12-16",
+        "label": "December 16, 2026",
+        "shortLabel": "Dec 16",
+        "count": 22,
         "source": "scraper"
       },
       "surplusPortal": false,
@@ -565,10 +559,10 @@
       "slug": "marion",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-09",
-        "label": "December 9, 2026",
-        "shortLabel": "Dec 9",
-        "count": 66,
+        "date": "2027-01-13",
+        "label": "January 13, 2027",
+        "shortLabel": "Jan 13",
+        "count": 63,
         "source": "scraper"
       },
       "surplusPortal": true,
