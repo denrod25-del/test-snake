@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T07:42:52Z",
+  "generated": "2026-12-11T07:50:38Z",
   "salesGenerated": "2026-12-07T06:55:18Z",
   "featuredSlugs": [
     "palm-beach",
@@ -67,10 +67,10 @@
       "slug": "brevard",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-10",
-        "label": "December 10, 2026",
-        "shortLabel": "Dec 10",
-        "count": 22,
+        "date": "2027-01-14",
+        "label": "January 14, 2027",
+        "shortLabel": "Jan 14",
+        "count": 47,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -385,10 +385,10 @@
       "slug": "hillsborough",
       "region": "Tampa Bay",
       "nextSale": {
-        "date": "2026-12-10",
-        "label": "December 10, 2026",
-        "shortLabel": "Dec 10",
-        "count": 4,
+        "date": "2026-12-17",
+        "label": "December 17, 2026",
+        "shortLabel": "Dec 17",
+        "count": 6,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -594,13 +594,7 @@
       "county": "Miami-Dade",
       "slug": "miami-dade",
       "region": "Southeast",
-      "nextSale": {
-        "date": "2026-12-10",
-        "label": "December 10, 2026",
-        "shortLabel": "Dec 10",
-        "count": 5,
-        "source": "scraper"
-      },
+      "nextSale": null,
       "surplusPortal": true,
       "surplusUrl": "https://www.miamidadeclerk.gov/clerk/property-tax-deeds.page",
       "permits": {
@@ -667,10 +661,10 @@
       "slug": "orange",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-10",
-        "label": "December 10, 2026",
-        "shortLabel": "Dec 10",
-        "count": 4,
+        "date": "2027-01-07",
+        "label": "January 7, 2027",
+        "shortLabel": "Jan 7",
+        "count": 24,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -817,10 +811,10 @@
       "slug": "seminole",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-10",
-        "label": "December 10, 2026",
-        "shortLabel": "Dec 10",
-        "count": 2,
+        "date": "2027-01-14",
+        "label": "January 14, 2027",
+        "shortLabel": "Jan 14",
+        "count": 13,
         "source": "scraper"
       },
       "surplusPortal": true,
