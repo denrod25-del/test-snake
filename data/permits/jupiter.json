@@ -1,12 +1,108 @@
 {
   "county": "Jupiter",
   "slug": "jupiter",
-  "generated": "2026-12-13T07:48:58Z",
+  "generated": "2026-12-14T07:57:00Z",
   "source": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "portalUrl": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov self-hosted; tenant JupiterFLProd)",
   "permitCount": 4000,
   "permitsByParcel": {
+    "30424124270022060": [
+      {
+        "permitNumber": "26-099587-ELEC-C",
+        "parcelId": "30424124270022060",
+        "address": "4601  MILITARY TRL  Unit: 206 JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Commercial Electrical Sub Permit",
+        "subtype": "No Fee Sub-Permit",
+        "description": "electrical interior modifications to convert it to a Medical Office. Adding one Restroom.",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-13",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/fcc888ef-90fa-4208-ab64-f5ea0e200fb9"
+      },
+      {
+        "permitNumber": "26-098522-NIMPT",
+        "parcelId": "30424124270022060",
+        "address": "4601 MILITARY TRL Unit: 206 JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Impact Fee Schedule - Impact Fees - Effective January 1, 2026",
+        "subtype": "Impact Fees - Effective January 1, 2026",
+        "description": "IMPACT FEES- CHANGE OF USE GEN OFFICE TO MEDICAL OFFICE Interior modifications to convert it to a Medical Office. Adding one Restroom.",
+        "status": "99 - Closed - JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-10-12",
+        "issuedDate": null,
+        "finalDate": "2026-10-13",
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/09999c9d-157b-42d9-a708-9e648f333f35"
+      },
+      {
+        "permitNumber": "26-097657-COMM",
+        "parcelId": "30424124270022060",
+        "address": "4601 MILITARY TRL Unit: 206 JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Commercial Alteration",
+        "subtype": "Alteration",
+        "description": "Interior modifications to convert it to a Medical Office. Adding one Restroom.",
+        "status": "70 - Issued",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-08-31",
+        "issuedDate": "2026-10-13",
+        "finalDate": null,
+        "expirationDate": "2027-04-11",
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/dd972061-0c43-4122-8531-55b74107cd58"
+      }
+    ],
+    "30424101070210090": [
+      {
+        "permitNumber": "26-010124-ROOF-R",
+        "parcelId": "30424101070210090",
+        "address": "303  8TH ST  JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Re-roof",
+        "subtype": "Roof - Residential - Re-Roof",
+        "description": "METAL RE ROOF",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-13",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/28295eeb-4dc4-4bbb-8dcb-42c2a5d67323"
+      }
+    ],
+    "30424112050020082": [
+      {
+        "permitNumber": "26-099586-AC",
+        "parcelId": "30424112050020082",
+        "address": "",
+        "city": "",
+        "type": "A/C Changeout",
+        "subtype": "Change Out",
+        "description": "exact change out 2.5 ton 7 kw heater",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-13",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/4abf1b77-e21f-4089-8346-625919f7425d"
+      }
+    ],
     "30424102080000843": [
       {
         "permitNumber": "26-010123-ROOF-R",
@@ -30781,44 +30877,6 @@
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/8a3aff9b-5f94-4759-9576-788863ad90c8"
       }
     ],
-    "30424124270022060": [
-      {
-        "permitNumber": "26-098522-NIMPT",
-        "parcelId": "30424124270022060",
-        "address": "4601 MILITARY TRL Unit: 206 JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Impact Fee Schedule - Impact Fees - Effective January 1, 2026",
-        "subtype": "Impact Fees - Effective January 1, 2026",
-        "description": "IMPACT FEES- CHANGE OF USE GEN OFFICE TO MEDICAL OFFICE Interior modifications to convert it to a Medical Office. Adding one Restroom.",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-10-12",
-        "issuedDate": null,
-        "finalDate": "2026-10-13",
-        "expirationDate": null,
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/09999c9d-157b-42d9-a708-9e648f333f35"
-      },
-      {
-        "permitNumber": "26-097657-COMM",
-        "parcelId": "30424124270022060",
-        "address": "4601 MILITARY TRL Unit: 206 JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Alteration",
-        "subtype": "Alteration",
-        "description": "Interior modifications to convert it to a Medical Office. Adding one Restroom.",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-31",
-        "issuedDate": "2026-10-13",
-        "finalDate": null,
-        "expirationDate": "2027-04-11",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/dd972061-0c43-4122-8531-55b74107cd58"
-      }
-    ],
     "30434108060030220": [
       {
         "permitNumber": "26-098521-PLUMR",
@@ -57887,24 +57945,6 @@
         "finalDate": null,
         "expirationDate": "2027-02-08",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/f62a6980-2eb2-43c3-9228-e52c9aeb7b1c"
-      },
-      {
-        "permitNumber": "26-095940-BLDR",
-        "parcelId": "30434116020005760",
-        "address": "101  CAPE POINTE CIR  JUPITER FL 33477",
-        "city": "JUPITER",
-        "type": "Residential Alteration",
-        "subtype": "Alteration",
-        "description": "Interior remodel of existing home per plans and specifications",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-23",
-        "issuedDate": "2026-07-02",
-        "finalDate": null,
-        "expirationDate": "2027-02-22",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/e9e1cc35-5b47-4a67-99df-7d0679abd6ec"
       }
     ],
     "30424102030070310": [
@@ -76687,46 +76727,6 @@
         "finalDate": "2026-11-20",
         "expirationDate": "2027-05-18",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/f643015f-df3d-4e1c-a708-99a869fb85af"
-      }
-    ],
-    "30424113170000540": [
-      {
-        "permitNumber": "26-095942-ELECR-R",
-        "parcelId": "30424113170000540",
-        "address": "119  VALENCIA BLVD  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Electrical Sub Permit",
-        "subtype": "No Fee Sub-Permit",
-        "description": "*** MASTER PERMIT #26-095436-BLDR *** Reinstallation of solar photovoltaic system for a reroof",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-23",
-        "issuedDate": "2026-06-24",
-        "finalDate": "2026-07-15",
-        "expirationDate": "2027-01-11",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/44dfcec8-5874-4846-b3f0-ed526871c408"
-      }
-    ],
-    "30434118040002604": [
-      {
-        "permitNumber": "26-095941-DEMO",
-        "parcelId": "30434118040002604",
-        "address": "2604  CAPTAINS WAY  JUPITER FL 33477",
-        "city": "JUPITER",
-        "type": "Commercial Demo - Interior Only",
-        "subtype": "Interior Only - Commercial",
-        "description": "Interior demolition of cabinets, tile and bathrooms",
-        "status": "99 - Closed - Cancelled",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-23",
-        "issuedDate": null,
-        "finalDate": "2026-09-18",
-        "expirationDate": null,
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/8ae47b02-ece5-49ee-a3d2-1b8dfab9f6bd"
       }
     ]
   }

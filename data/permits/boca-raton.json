@@ -1,7 +1,7 @@
 {
   "county": "Boca Raton",
   "slug": "boca-raton",
-  "generated": "2026-12-13T07:39:27Z",
+  "generated": "2026-12-14T07:49:05Z",
   "source": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "portalUrl": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov 'Boca eHub' \u2014 no contractor/valuation in public API)",
@@ -25,6 +25,86 @@
         "finalDate": null,
         "expirationDate": "2027-04-19",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/6d00a231-bd8e-4356-9b77-9458332f6a3b"
+      }
+    ],
+    "06424711100020050": [
+      {
+        "permitNumber": "BPQ-2026-02957",
+        "parcelId": "06424711100020050",
+        "address": "2356 NW 49th Ln   Boca Raton FL 33431",
+        "city": "Boca Raton",
+        "type": "Re-Roof - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
+        "subtype": "Re-roof ",
+        "description": "Tile reroof",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-13",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/b6c74912-cf83-4ba7-b641-97e1eb8aa145"
+      }
+    ],
+    "06434632210060010": [
+      {
+        "permitNumber": "BPQ-2026-02956",
+        "parcelId": "06434632210060010",
+        "address": "7298 NW 4th Ave   Boca Raton FL 33487",
+        "city": "Boca Raton",
+        "type": "Re-Roof - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
+        "subtype": "Re-roof ",
+        "description": "Metal reroof",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-13",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/f4e174a9-4b01-4995-91aa-184c1685a9ce"
+      }
+    ],
+    "06424715010000810": [
+      {
+        "permitNumber": "BPR-2026-03358",
+        "parcelId": "06424715010000810",
+        "address": "6749 S Grande Dr   Boca Raton FL 33433",
+        "city": "Boca Raton",
+        "type": "Plumbing/Piping/Plumbing Fixtures - Building (Residential)",
+        "subtype": "Plumbing Piping/ Fixtures",
+        "description": "Plumbing for a new Thermeau heat pump for the swimming pool",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-13",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/b1ae3d9d-5c41-4205-9d06-606cd1026c54"
+      }
+    ],
+    "06434704040070070": [
+      {
+        "permitNumber": "BPR-2026-03357",
+        "parcelId": "06434704040070070",
+        "address": "755  Forsyth St   Boca Raton FL 33487",
+        "city": "Boca Raton",
+        "type": "Demolition of a Complete Structure Residential",
+        "subtype": "Demolition",
+        "description": "DEMO OF CURRENT RESIDENCE",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-13",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/4a4b0b5b-50e3-42a7-84d8-eeeacb3ae994"
       }
     ],
     "06424701040020010": [
@@ -47555,24 +47635,6 @@
         "finalDate": null,
         "expirationDate": "2027-05-12",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/e7197cf4-9c2a-4552-a8a2-66033b610faf"
-      },
-      {
-        "permitNumber": "BPC-2026-01578",
-        "parcelId": "06424714000005070",
-        "address": "2000 W Glades Rd   Boca Raton FL 33431",
-        "city": "Boca Raton",
-        "type": "Mechanical HVAC Interior And Exterior",
-        "subtype": "Mechanical HVAC Int/Ext",
-        "description": "AC Unit Tie Down Only",
-        "status": "Complete",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-25",
-        "issuedDate": "2026-09-09",
-        "finalDate": "2026-11-23",
-        "expirationDate": "2027-05-17",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/8121f84b-f5ef-4490-8dbc-23fb9e604271"
       }
     ],
     "06434719050040170": [
@@ -73849,66 +73911,6 @@
         "finalDate": null,
         "expirationDate": null,
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/5a8b6bbe-d1a1-4b3f-89ab-164f8f2bc479"
-      }
-    ],
-    "06434719226040320": [
-      {
-        "permitNumber": "BPM-2026-02280",
-        "parcelId": "06434719226040320",
-        "address": "604 NW 13th St  0320 Unit: 0320 Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Electrical Water Heater Changeout Multifamily",
-        "subtype": "Water heater changeout (elect)",
-        "description": "WATER HEATER INSTALL",
-        "status": "PreScreen",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-26",
-        "issuedDate": null,
-        "finalDate": null,
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/82bd9569-ae3a-494f-b8ab-568126b66c23"
-      }
-    ],
-    "0642472412": [
-      {
-        "permitNumber": "BPM-2026-02279",
-        "parcelId": "0642472412",
-        "address": "1050 NW 13th St Unit: CA Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Dumpster Enclosure/ Park structure Multifamily",
-        "subtype": "Dumpster Enclosure/Park Structure",
-        "description": "Installing 4 pole, 4 lights, 4 receptacles and 4 BBQ Grills",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-26",
-        "issuedDate": null,
-        "finalDate": "2026-12-08",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/ee837549-1cd7-4eac-b156-ad6546452494"
-      }
-    ],
-    "06424704070000110": [
-      {
-        "permitNumber": "BPR-2026-02325",
-        "parcelId": "06424704070000110",
-        "address": "5865 NW 42nd Way   Boca Raton FL 33496",
-        "city": "Boca Raton",
-        "type": "Fence/Site Wall - Building (Residential)",
-        "subtype": "Fence/Site Wall/ Gate",
-        "description": "install 73'x4'high alum fence w/2-gates",
-        "status": "Complete",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-08-25",
-        "issuedDate": "2026-09-23",
-        "finalDate": "2026-10-05",
-        "expirationDate": "2027-03-31",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/fbac8521-be54-461a-8a6c-613dcb53d7f0"
       }
     ]
   }
