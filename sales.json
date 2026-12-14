@@ -1,24 +1,18 @@
 {
-  "generated": "2026-12-07T06:55:18Z",
+  "generated": "2026-12-14T07:03:58Z",
   "stats": {
-    "scraped": 28,
+    "scraped": 26,
     "manual": 0,
     "curated": 0,
-    "failed": 5,
+    "failed": 7,
     "skipped": 9
   },
   "sales": {
     "Alachua": [
       {
-        "date": "2026-12-08",
-        "source": "scraper",
-        "count": 3,
-        "officialUrl": "https://alachua.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/08/2026"
-      },
-      {
         "date": "2026-12-15",
         "source": "scraper",
-        "count": 2,
+        "count": 1,
         "officialUrl": "https://alachua.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/15/2026"
       },
       {
@@ -48,7 +42,7 @@
       {
         "date": "2027-02-09",
         "source": "scraper",
-        "count": 3,
+        "count": 4,
         "officialUrl": "https://alachua.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/09/2027"
       },
       {
@@ -62,36 +56,40 @@
         "source": "scraper",
         "count": 5,
         "officialUrl": "https://alachua.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/23/2027"
+      },
+      {
+        "date": "2027-03-02",
+        "source": "scraper",
+        "count": 4,
+        "officialUrl": "https://alachua.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=03/02/2027"
       }
     ],
     "Brevard": [
       {
-        "date": "2026-12-10",
-        "source": "scraper",
-        "count": 22,
-        "officialUrl": "https://brevard.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/10/2026"
-      },
-      {
         "date": "2027-01-14",
         "source": "scraper",
-        "count": 47,
+        "count": 46,
         "officialUrl": "https://brevard.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/14/2027"
-      }
-    ],
-    "Charlotte": [
+      },
       {
-        "date": "2026-12-08",
+        "date": "2027-02-18",
         "source": "scraper",
-        "count": 22,
-        "officialUrl": "https://charlotte.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/08/2026"
+        "count": 24,
+        "officialUrl": "https://brevard.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/18/2027"
       }
     ],
     "Citrus": [
       {
         "date": "2026-12-16",
         "source": "scraper",
-        "count": 49,
+        "count": 46,
         "officialUrl": "https://citrus.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/16/2026"
+      },
+      {
+        "date": "2027-01-13",
+        "source": "scraper",
+        "count": 69,
+        "officialUrl": "https://citrus.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/13/2027"
       }
     ],
     "Clay": [
@@ -104,7 +102,7 @@
       {
         "date": "2027-02-17",
         "source": "scraper",
-        "count": 2,
+        "count": 5,
         "officialUrl": "https://clay.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/17/2027"
       }
     ],
@@ -112,33 +110,39 @@
       {
         "date": "2027-01-13",
         "source": "scraper",
-        "count": 250,
+        "count": 236,
         "officialUrl": "https://duval.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/13/2027"
+      },
+      {
+        "date": "2027-02-10",
+        "source": "scraper",
+        "count": 1,
+        "officialUrl": "https://duval.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/10/2027"
       }
     ],
     "Escambia": [
       {
         "date": "2027-01-06",
         "source": "scraper",
-        "count": 31,
+        "count": 28,
         "officialUrl": "https://escambia.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/06/2027"
       },
       {
         "date": "2027-02-03",
         "source": "scraper",
-        "count": 42,
+        "count": 39,
         "officialUrl": "https://escambia.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/03/2027"
       },
       {
         "date": "2027-03-03",
         "source": "scraper",
-        "count": 36,
+        "count": 34,
         "officialUrl": "https://escambia.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=03/03/2027"
       },
       {
         "date": "2027-04-07",
         "source": "scraper",
-        "count": 37,
+        "count": 35,
         "officialUrl": "https://escambia.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=04/07/2027"
       },
       {
@@ -162,31 +166,17 @@
         "officialUrl": "https://flagler.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027"
       }
     ],
-    "Hernando": [
-      {
-        "date": "2026-12-09",
-        "source": "scraper",
-        "count": 9,
-        "officialUrl": "https://hernando.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/09/2026"
-      }
-    ],
     "Highlands": [
-      {
-        "date": "2026-12-09",
-        "source": "scraper",
-        "count": 29,
-        "officialUrl": "https://highlands.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/09/2026"
-      },
       {
         "date": "2026-12-16",
         "source": "scraper",
-        "count": 22,
+        "count": 21,
         "officialUrl": "https://highlands.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/16/2026"
       },
       {
         "date": "2026-12-30",
         "source": "scraper",
-        "count": 24,
+        "count": 23,
         "officialUrl": "https://highlands.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/30/2026"
       },
       {
@@ -204,21 +194,15 @@
       {
         "date": "2027-01-20",
         "source": "scraper",
-        "count": 2,
+        "count": 3,
         "officialUrl": "https://highlands.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/20/2027"
       }
     ],
     "Hillsborough": [
       {
-        "date": "2026-12-10",
-        "source": "scraper",
-        "count": 4,
-        "officialUrl": "https://hillsborough.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/10/2026"
-      },
-      {
         "date": "2026-12-17",
         "source": "scraper",
-        "count": 6,
+        "count": 5,
         "officialUrl": "https://hillsborough.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/17/2026"
       },
       {
@@ -230,7 +214,7 @@
       {
         "date": "2027-01-28",
         "source": "scraper",
-        "count": 6,
+        "count": 12,
         "officialUrl": "https://hillsborough.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/28/2027"
       },
       {
@@ -238,37 +222,37 @@
         "source": "scraper",
         "count": 17,
         "officialUrl": "https://hillsborough.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/04/2027"
+      },
+      {
+        "date": "2027-03-04",
+        "source": "scraper",
+        "count": 13,
+        "officialUrl": "https://hillsborough.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=03/04/2027"
       }
     ],
     "Lee": [
       {
-        "date": "2026-12-08",
-        "source": "scraper",
-        "count": 4,
-        "officialUrl": "https://lee.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/08/2026"
-      },
-      {
         "date": "2026-12-15",
         "source": "scraper",
-        "count": 5,
+        "count": 4,
         "officialUrl": "https://lee.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/15/2026"
       },
       {
         "date": "2027-01-05",
         "source": "scraper",
-        "count": 51,
+        "count": 44,
         "officialUrl": "https://lee.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027"
       },
       {
         "date": "2027-01-12",
         "source": "scraper",
-        "count": 48,
+        "count": 45,
         "officialUrl": "https://lee.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027"
       },
       {
         "date": "2027-01-26",
         "source": "scraper",
-        "count": 19,
+        "count": 18,
         "officialUrl": "https://lee.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/26/2027"
       },
       {
@@ -276,29 +260,23 @@
         "source": "scraper",
         "count": 61,
         "officialUrl": "https://lee.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/02/2027"
+      },
+      {
+        "date": "2027-02-09",
+        "source": "scraper",
+        "count": 94,
+        "officialUrl": "https://lee.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/09/2027"
       }
     ],
     "Manatee": [
       {
-        "date": "2026-12-07",
-        "source": "scraper",
-        "count": 5,
-        "officialUrl": "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/07/2026"
-      },
-      {
         "date": "2026-12-21",
         "source": "scraper",
-        "count": 7,
+        "count": 6,
         "officialUrl": "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/21/2026"
       }
     ],
     "Marion": [
-      {
-        "date": "2026-12-09",
-        "source": "scraper",
-        "count": 66,
-        "officialUrl": "https://marion.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/09/2026"
-      },
       {
         "date": "2027-01-13",
         "source": "scraper",
@@ -310,16 +288,16 @@
       {
         "date": "2026-12-16",
         "source": "scraper",
-        "count": 19,
+        "count": 18,
         "officialUrl": "https://martin.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/16/2026"
       }
     ],
     "Miami-Dade": [
       {
-        "date": "2026-12-10",
+        "date": "2027-01-07",
         "source": "scraper",
-        "count": 5,
-        "officialUrl": "https://miamidade.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/10/2026"
+        "count": 2,
+        "officialUrl": "https://miamidade.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/07/2027"
       }
     ],
     "Nassau": [
@@ -338,22 +316,22 @@
     ],
     "Orange": [
       {
-        "date": "2026-12-10",
-        "source": "scraper",
-        "count": 4,
-        "officialUrl": "https://orange.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/10/2026"
-      },
-      {
         "date": "2027-01-07",
         "source": "scraper",
-        "count": 24,
+        "count": 23,
         "officialUrl": "https://orange.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/07/2027"
       },
       {
         "date": "2027-01-21",
         "source": "scraper",
-        "count": 37,
+        "count": 34,
         "officialUrl": "https://orange.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/21/2027"
+      },
+      {
+        "date": "2027-01-28",
+        "source": "scraper",
+        "count": 19,
+        "officialUrl": "https://orange.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/28/2027"
       }
     ],
     "Osceola": [
@@ -362,31 +340,37 @@
         "source": "scraper",
         "count": 26,
         "officialUrl": "https://osceola.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/15/2026"
+      },
+      {
+        "date": "2027-01-19",
+        "source": "scraper",
+        "count": 29,
+        "officialUrl": "https://osceola.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/19/2027"
       }
     ],
     "Palm Beach": [
       {
         "date": "2026-12-16",
         "source": "scraper",
-        "count": 24,
+        "count": 11,
         "officialUrl": "https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/16/2026"
       },
       {
         "date": "2027-01-13",
         "source": "scraper",
-        "count": 60,
+        "count": 45,
         "officialUrl": "https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/13/2027"
       },
       {
         "date": "2027-02-10",
         "source": "scraper",
-        "count": 63,
+        "count": 59,
         "officialUrl": "https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=02/10/2027"
       },
       {
         "date": "2027-03-17",
         "source": "scraper",
-        "count": 12,
+        "count": 17,
         "officialUrl": "https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=03/17/2027"
       }
     ],
@@ -394,21 +378,27 @@
       {
         "date": "2026-12-16",
         "source": "scraper",
-        "count": 29,
+        "count": 19,
         "officialUrl": "https://pinellas.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/16/2026"
+      },
+      {
+        "date": "2027-01-20",
+        "source": "scraper",
+        "count": 32,
+        "officialUrl": "https://pinellas.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/20/2027"
       }
     ],
     "Polk": [
       {
         "date": "2026-12-17",
         "source": "scraper",
-        "count": 30,
+        "count": 26,
         "officialUrl": "https://polk.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/17/2026"
       },
       {
         "date": "2027-01-21",
         "source": "scraper",
-        "count": 40,
+        "count": 37,
         "officialUrl": "https://polk.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/21/2027"
       },
       {
@@ -422,7 +412,7 @@
       {
         "date": "2026-12-16",
         "source": "scraper",
-        "count": 34,
+        "count": 33,
         "officialUrl": "https://putnam.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/16/2026"
       },
       {
@@ -442,17 +432,11 @@
       {
         "date": "2027-01-11",
         "source": "scraper",
-        "count": 10,
+        "count": 8,
         "officialUrl": "https://stlucie.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027"
       }
     ],
     "Santa Rosa": [
-      {
-        "date": "2026-12-07",
-        "source": "scraper",
-        "count": 6,
-        "officialUrl": "https://santarosa.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/07/2026"
-      },
       {
         "date": "2026-12-14",
         "source": "scraper",
@@ -468,12 +452,6 @@
     ],
     "Seminole": [
       {
-        "date": "2026-12-10",
-        "source": "scraper",
-        "count": 2,
-        "officialUrl": "https://seminole.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/10/2026"
-      },
-      {
         "date": "2027-01-14",
         "source": "scraper",
         "count": 13,
@@ -481,12 +459,6 @@
       }
     ],
     "Volusia": [
-      {
-        "date": "2026-12-08",
-        "source": "scraper",
-        "count": 6,
-        "officialUrl": "https://volusia.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/08/2026"
-      },
       {
         "date": "2026-12-15",
         "source": "scraper",
@@ -496,7 +468,7 @@
       {
         "date": "2027-01-05",
         "source": "scraper",
-        "count": 4,
+        "count": 3,
         "officialUrl": "https://volusia.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027"
       },
       {
