@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T07:57:07Z",
+  "generated": "2026-12-15T07:43:27Z",
   "salesGenerated": "2026-12-14T07:03:58Z",
   "featuredSlugs": [
     "palm-beach",
@@ -787,10 +787,10 @@
       "slug": "santa-rosa",
       "region": "Northwest",
       "nextSale": {
-        "date": "2026-12-14",
-        "label": "December 14, 2026",
-        "shortLabel": "Dec 14",
-        "count": 16,
+        "date": "2027-01-11",
+        "label": "January 11, 2027",
+        "shortLabel": "Jan 11",
+        "count": 10,
         "source": "scraper"
       },
       "surplusPortal": true,
