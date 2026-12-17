@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T07:47:43Z",
+  "generated": "2026-12-17T07:46:07Z",
   "salesGenerated": "2026-12-14T07:03:58Z",
   "featuredSlugs": [
     "palm-beach",
@@ -121,10 +121,10 @@
       "slug": "citrus",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-16",
-        "label": "December 16, 2026",
-        "shortLabel": "Dec 16",
-        "count": 46,
+        "date": "2027-01-13",
+        "label": "January 13, 2027",
+        "shortLabel": "Jan 13",
+        "count": 69,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -367,10 +367,10 @@
       "slug": "highlands",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-16",
-        "label": "December 16, 2026",
-        "shortLabel": "Dec 16",
-        "count": 21,
+        "date": "2026-12-30",
+        "label": "December 30, 2026",
+        "shortLabel": "Dec 30",
+        "count": 23,
         "source": "scraper"
       },
       "surplusPortal": false,
@@ -576,13 +576,7 @@
       "county": "Martin",
       "slug": "martin",
       "region": "Southeast",
-      "nextSale": {
-        "date": "2026-12-16",
-        "label": "December 16, 2026",
-        "shortLabel": "Dec 16",
-        "count": 18,
-        "source": "scraper"
-      },
+      "nextSale": null,
       "surplusPortal": false,
       "surplusUrl": null,
       "permits": {
@@ -703,10 +697,10 @@
       "slug": "palm-beach",
       "region": "Southeast",
       "nextSale": {
-        "date": "2026-12-16",
-        "label": "December 16, 2026",
-        "shortLabel": "Dec 16",
-        "count": 11,
+        "date": "2027-01-13",
+        "label": "January 13, 2027",
+        "shortLabel": "Jan 13",
+        "count": 45,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -733,10 +727,10 @@
       "slug": "pinellas",
       "region": "Tampa Bay",
       "nextSale": {
-        "date": "2026-12-16",
-        "label": "December 16, 2026",
-        "shortLabel": "Dec 16",
-        "count": 19,
+        "date": "2027-01-20",
+        "label": "January 20, 2027",
+        "shortLabel": "Jan 20",
+        "count": 32,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -769,10 +763,10 @@
       "slug": "putnam",
       "region": "Northeast",
       "nextSale": {
-        "date": "2026-12-16",
-        "label": "December 16, 2026",
-        "shortLabel": "Dec 16",
-        "count": 33,
+        "date": "2027-01-13",
+        "label": "January 13, 2027",
+        "shortLabel": "Jan 13",
+        "count": 30,
         "source": "scraper"
       },
       "surplusPortal": false,
