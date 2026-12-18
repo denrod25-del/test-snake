@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T07:46:07Z",
+  "generated": "2026-12-18T07:48:46Z",
   "salesGenerated": "2026-12-14T07:03:58Z",
   "featuredSlugs": [
     "palm-beach",
@@ -385,10 +385,10 @@
       "slug": "hillsborough",
       "region": "Tampa Bay",
       "nextSale": {
-        "date": "2026-12-17",
-        "label": "December 17, 2026",
-        "shortLabel": "Dec 17",
-        "count": 5,
+        "date": "2027-01-07",
+        "label": "January 7, 2027",
+        "shortLabel": "Jan 7",
+        "count": 9,
         "source": "scraper"
       },
       "surplusPortal": true,
@@ -745,10 +745,10 @@
       "slug": "polk",
       "region": "Central",
       "nextSale": {
-        "date": "2026-12-17",
-        "label": "December 17, 2026",
-        "shortLabel": "Dec 17",
-        "count": 26,
+        "date": "2027-01-21",
+        "label": "January 21, 2027",
+        "shortLabel": "Jan 21",
+        "count": 37,
         "source": "scraper"
       },
       "surplusPortal": true,
