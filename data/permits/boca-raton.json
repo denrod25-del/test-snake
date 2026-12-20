@@ -1,7 +1,7 @@
 {
   "county": "Boca Raton",
   "slug": "boca-raton",
-  "generated": "2026-12-19T07:37:31Z",
+  "generated": "2026-12-20T07:37:59Z",
   "source": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "portalUrl": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov 'Boca eHub' \u2014 no contractor/valuation in public API)",
@@ -25,6 +25,122 @@
         "finalDate": null,
         "expirationDate": "2027-04-19",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/6d00a231-bd8e-4356-9b77-9458332f6a3b"
+      }
+    ],
+    "06434732020080020": [
+      {
+        "permitNumber": "BPR-2026-03450",
+        "parcelId": "06434732020080020",
+        "address": "783  Valencia Dr   Boca Raton FL 33432",
+        "city": "Boca Raton",
+        "type": "New Single Family Detached - Building (Residential)",
+        "subtype": "New Single Family Detached",
+        "description": "NEW SINGLE FAMILY HOME",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-19",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/c2347165-bc5c-4289-aa64-a0a24b0d6e2d"
+      }
+    ],
+    "06424714140010020": [
+      {
+        "permitNumber": "BPC-2026-02415",
+        "parcelId": "06424714140010020",
+        "address": "2201 NW Corporate Blvd  200 Unit: 200 Boca Raton FL 33431",
+        "city": "Boca Raton",
+        "type": "Interior Only Alteration - Building (Commercial)",
+        "subtype": "Interior Only Alteration",
+        "description": "Demolition of Concrete Stairs and Installation of Steel Syairs. This work includes foundations.",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-19",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/8988f9d3-e6cd-4005-9792-301e1c1d3597"
+      }
+    ],
+    "06424724140020111": [
+      {
+        "permitNumber": "BPR-2026-03449",
+        "parcelId": "06424724140020111",
+        "address": "399 NW 9th Ter   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Addition/Interior and/or Exterior Alteration - Building (Residential)",
+        "subtype": "Addition Int And/ Or Ext Alteration",
+        "description": "Pool Deck Addition",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-19",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/ee37e1e7-baf8-4001-b1c1-9392a5afd3be"
+      },
+      {
+        "permitNumber": "BPR-2026-03271",
+        "parcelId": "06424724140020111",
+        "address": "399 NW 9th Ter   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Interior and Exterior Work - Building (Residential)",
+        "subtype": "Interior and Exterior Work",
+        "description": "Garage Opening Adjustment",
+        "status": "In Review",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-03",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/d21d2348-7690-456e-98f5-769ba3fb509f"
+      },
+      {
+        "permitNumber": "BPM-2026-03108",
+        "parcelId": "06424724140020111",
+        "address": "399 NW 9th Ter   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Addition Interior And/ Or Exterior Alteration",
+        "subtype": "Addition Int And/ Or Ext Alteration",
+        "description": "Garage Opening Adjustment",
+        "status": "Withdrawn",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-02",
+        "issuedDate": null,
+        "finalDate": "2026-12-03",
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/db1c1da3-289b-4e60-8c65-9f73d49b74e3"
+      }
+    ],
+    "06434728040000030": [
+      {
+        "permitNumber": "BPC-2026-02414",
+        "parcelId": "06434728040000030",
+        "address": "700 S Ocean Blvd  0700 Unit: 0700 Boca Raton FL 33432",
+        "city": "Boca Raton",
+        "type": "Interior Only Alteration - Building (Commercial)",
+        "subtype": "Interior Only Alteration",
+        "description": "ELSS Master Permit requested - Engineered Life Safety System, Sabal Point Apartment Association, 700 South Ocean Blvd. Please route to Fire (Chief Dan Rush) for review. This is a master permit for the ELSS scope. The job value shown covers the master permit only. Each sub permit will carry its own cost as it is added to the project.",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-19",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/3d7fb10a-a8a9-4af5-9d74-7ddbc2f67452"
       }
     ],
     "06424724120011130": [
@@ -10250,7 +10366,7 @@
         "type": "Window/Door/Shutter - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
         "subtype": "Window/ door/ shutter ",
         "description": "Installation of (17) Hurricane Accordion shutters, (5) 5 Manual Crank Roll Shutters, and (1)  Motorized Ultrashield Hurricane Screen. The Ultrashield will plug into existing electrical outlet. No electrical work required.",
-        "status": "In Review",
+        "status": "Resubmit Requested",
         "applicantName": null,
         "contractor": null,
         "valuation": null,
@@ -10716,7 +10832,7 @@
         "type": "Demolition of a Complete Structure Residential",
         "subtype": "Demolition",
         "description": "Demolition of residential structure",
-        "status": "In Review",
+        "status": "Resubmit Requested",
         "applicantName": null,
         "contractor": null,
         "valuation": null,
@@ -19729,44 +19845,6 @@
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/2d74fb41-3ed9-40e9-92a6-ed7c161c84d0"
       }
     ],
-    "06424724140020111": [
-      {
-        "permitNumber": "BPR-2026-03271",
-        "parcelId": "06424724140020111",
-        "address": "399 NW 9th Ter   Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Interior and Exterior Work - Building (Residential)",
-        "subtype": "Interior and Exterior Work",
-        "description": "Garage Opening Adjustment",
-        "status": "In Review",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-12-03",
-        "issuedDate": null,
-        "finalDate": null,
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/d21d2348-7690-456e-98f5-769ba3fb509f"
-      },
-      {
-        "permitNumber": "BPM-2026-03108",
-        "parcelId": "06424724140020111",
-        "address": "399 NW 9th Ter   Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Addition Interior And/ Or Exterior Alteration",
-        "subtype": "Addition Int And/ Or Ext Alteration",
-        "description": "Garage Opening Adjustment",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-12-02",
-        "issuedDate": null,
-        "finalDate": "2026-12-03",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/db1c1da3-289b-4e60-8c65-9f73d49b74e3"
-      }
-    ],
     "06424710030010440": [
       {
         "permitNumber": "BPR-2026-03272",
@@ -24643,24 +24721,6 @@
         "finalDate": "2026-11-05",
         "expirationDate": "2027-05-03",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/35157938-2c61-4af2-bce4-427c987efda3"
-      },
-      {
-        "permitNumber": "BPM-2026-02357",
-        "parcelId": "06434720150020021",
-        "address": "1350 N Dixie Hwy CA Unit: CA Boca Raton FL 33432",
-        "city": "Boca Raton",
-        "type": "Temporary Office/ Sales Trailer Multifamily",
-        "subtype": "Temporary Office/Sales Trailer",
-        "description": "Temporary Trailer for Construction",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-02",
-        "issuedDate": "2026-10-07",
-        "finalDate": null,
-        "expirationDate": "2027-04-21",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/70ea1d60-9bad-4b48-9485-d77dca373732"
       }
     ],
     "06424725120570130": [
@@ -73525,24 +73585,6 @@
         "finalDate": null,
         "expirationDate": "2027-03-30",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/840d187b-be9e-43cf-9fbc-4102303b4b26"
-      },
-      {
-        "permitNumber": "BPR-2026-02396",
-        "parcelId": "06434716100002060",
-        "address": "941  Sweetwater Ln  206 Unit: 206 Boca Raton FL 33431",
-        "city": "Boca Raton",
-        "type": "Electrical Service/ Panel Work - Building (Residential)",
-        "subtype": "Electrical",
-        "description": "replace electrical interior panel",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-02",
-        "issuedDate": null,
-        "finalDate": "2026-09-03",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/5185ac7b-2950-4075-aae8-af3cf46d269f"
       }
     ],
     "06424704230000360": [
@@ -73701,24 +73743,6 @@
         "finalDate": null,
         "expirationDate": "2027-03-29",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/5bd1c779-c64a-4e35-bc77-00bace5b14a6"
-      },
-      {
-        "permitNumber": "BPR-2026-02397",
-        "parcelId": "06434728200011030",
-        "address": "1000 S Ocean Blvd  103 Unit: 103 Boca Raton FL 33432",
-        "city": "Boca Raton",
-        "type": "Interior Renovation/ Alteration Residential - Building (Residential)",
-        "subtype": "Interior Only Alteration",
-        "description": "Renovation of Bathrooms & Kitchen",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-02",
-        "issuedDate": null,
-        "finalDate": "2026-09-03",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/dd93eb3b-11b1-4bf9-8239-bd96b1071616"
       }
     ],
     "06434632390170250": [
@@ -73899,26 +73923,6 @@
         "finalDate": "2026-11-16",
         "expirationDate": "2027-05-17",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/db19acc6-9eee-4ae7-81a1-8a03a5e94a10"
-      }
-    ],
-    "06424714100090140": [
-      {
-        "permitNumber": "BPR-2026-02399",
-        "parcelId": "06424714100090140",
-        "address": "1981 NW 25th St Boca Raton FL 33431",
-        "city": "Boca Raton",
-        "type": "Fence/Site Wall - Building (Residential)",
-        "subtype": "Fence/Site Wall/ Gate",
-        "description": "FURNISH AND INSTSALL 208' OF 4' TALL BRONZE WR-1 ALUMINIUM FENCING PICKETS MEASURE 3/4\" SPACED 3 3/4 \" APART. INCLUDES (2) 4'W 4'H GATES (1) 5'W 4'H GATE",
-        "status": "Complete",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-02",
-        "issuedDate": "2026-09-02",
-        "finalDate": "2026-10-08",
-        "expirationDate": "2027-04-05",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/0c84998d-2c66-4086-a075-04dc6a86c801"
       }
     ]
   }
