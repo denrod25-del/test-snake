@@ -1,12 +1,70 @@
 {
   "county": "Jupiter",
   "slug": "jupiter",
-  "generated": "2026-12-20T07:46:23Z",
+  "generated": "2026-12-21T07:46:46Z",
   "source": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "portalUrl": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov self-hosted; tenant JupiterFLProd)",
   "permitCount": 4000,
   "permitsByParcel": {
+    "30424123080160120": [
+      {
+        "permitNumber": "26-099697-AC",
+        "parcelId": "30424123080160120",
+        "address": "4739  CHANCELLOR DR  Unit: 12 JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "A/C Changeout",
+        "subtype": "Change Out",
+        "description": "Replace ac equipment like for like chang eout",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-20",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/3388709a-32ef-4566-a773-f43764e28b75"
+      }
+    ],
+    "30424111150003320": [
+      {
+        "permitNumber": "26-099696-BLDR",
+        "parcelId": "30424111150003320",
+        "address": "218  HAMPTON CT  JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Alteration",
+        "subtype": "Alteration",
+        "description": "Interior renovation, New Kitchen cabinets, Flooring, Master Bathroom shower, Few non structural wall changes, , lighting can changes, Electrical panel change, guest bath tile and new Tub, Laundry room",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-20",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/cd58660e-d1f3-4378-bac0-234e34a29070"
+      },
+      {
+        "permitNumber": "26-099124-DEMO",
+        "parcelId": "30424111150003320",
+        "address": "218 HAMPTON CT JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "Residential Demo - Interior Only",
+        "subtype": "Interior Only - Residential",
+        "description": "Cabinet, shiplap and floor demo",
+        "status": "70 - Issued",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-11-13",
+        "issuedDate": "2026-11-25",
+        "finalDate": null,
+        "expirationDate": "2027-05-24",
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/a828c59a-81ee-46bd-9afe-7f89e9da7498"
+      }
+    ],
     "30424110260070015": [
       {
         "permitNumber": "26-099695-AC",
@@ -18895,26 +18953,6 @@
         "finalDate": null,
         "expirationDate": "2027-06-07",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/3f5cecdb-670c-4655-947c-1e0878306845"
-      }
-    ],
-    "30424111150003320": [
-      {
-        "permitNumber": "26-099124-DEMO",
-        "parcelId": "30424111150003320",
-        "address": "218 HAMPTON CT JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Demo - Interior Only",
-        "subtype": "Interior Only - Residential",
-        "description": "Cabinet, shiplap and floor demo",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-11-13",
-        "issuedDate": "2026-11-25",
-        "finalDate": null,
-        "expirationDate": "2027-05-24",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/a828c59a-81ee-46bd-9afe-7f89e9da7498"
       }
     ],
     "30424114050002300": [
@@ -39901,24 +39939,6 @@
         "finalDate": "2026-08-13",
         "expirationDate": "2027-02-08",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/6f8c9f96-2ac2-4e6c-bd48-52ee8956af64"
-      },
-      {
-        "permitNumber": "26-096063-BLDR",
-        "parcelId": "30424124010001520",
-        "address": "154  REDWOOD DR  PRIVATE PROVIDER JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Alteration",
-        "subtype": "Alteration",
-        "description": "kitchen and bath remodel",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-29",
-        "issuedDate": "2026-08-03",
-        "finalDate": null,
-        "expirationDate": "2027-01-30",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/c8178e2c-0cca-46e6-b518-3aa2160064e1"
       }
     ],
     "30424101310000070": [
@@ -47683,24 +47703,6 @@
         "finalDate": "2026-09-18",
         "expirationDate": null,
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/a71660c1-ad12-4338-b65e-c4a7684d5970"
-      },
-      {
-        "permitNumber": "26-096064-MECHC",
-        "parcelId": "30424102010000440",
-        "address": "1695 W INDIANTOWN RD  PRIVATE PROVIDER Unit: 19-20 JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Mechanical",
-        "subtype": "Mechanical",
-        "description": "MASTER PERMIT-  26-094344-COMM\n\nUnload and erect new customer provided walk in cooler/freezer combo",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-29",
-        "issuedDate": "2026-08-24",
-        "finalDate": "2026-09-25",
-        "expirationDate": "2027-03-09",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/5ea1b437-25a8-42d5-895d-87e03c4a0dfe"
       }
     ],
     "30434108030055105": [
@@ -76703,26 +76705,6 @@
         "finalDate": null,
         "expirationDate": null,
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/9a4e2962-d797-4365-ad3b-ff9d9887fe19"
-      }
-    ],
-    "30434117021570020": [
-      {
-        "permitNumber": "26-096065-BLDR",
-        "parcelId": "30434117021570020",
-        "address": "2810  28TH CT  JUPITER FL 33477",
-        "city": "JUPITER",
-        "type": "Residential Windows, Doors, Garage Doors",
-        "subtype": "Windows, Doors, Garage Doors",
-        "description": "Installation of new hurricane rated SGD doors.",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-06-29",
-        "issuedDate": "2026-07-09",
-        "finalDate": "2026-10-12",
-        "expirationDate": "2027-04-07",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/20bd2868-e7a7-456a-8e74-6d6cdeddf17e"
       }
     ]
   }

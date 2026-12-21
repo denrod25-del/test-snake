@@ -1,7 +1,7 @@
 {
   "county": "Boca Raton",
   "slug": "boca-raton",
-  "generated": "2026-12-20T07:37:59Z",
+  "generated": "2026-12-21T07:37:49Z",
   "source": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "portalUrl": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov 'Boca eHub' \u2014 no contractor/valuation in public API)",
@@ -25,6 +25,104 @@
         "finalDate": null,
         "expirationDate": "2027-04-19",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/6d00a231-bd8e-4356-9b77-9458332f6a3b"
+      }
+    ],
+    "06434707020270331": [
+      {
+        "permitNumber": "BPR-2026-03451",
+        "parcelId": "06434707020270331",
+        "address": "4225 NW 5th Ave   Boca Raton FL 33431",
+        "city": "Boca Raton",
+        "type": "Addition/Interior and/or Exterior Alteration - Building (Residential)",
+        "subtype": "Addition Int And/ Or Ext Alteration",
+        "description": "Level 2 alteration to existing one-story house: convert the existing 458 sq ft garage to a bedroom, add a bathroom, relocate washer and dryer to a new laundry, and add 2 office spaces, all within the existing garage area. Electrical, mechanical, and plumbing systems adjusted as needed. No square footage added to existing footprint.",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-20",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/0c5f04dd-3d17-40c5-89ca-2a527f14ff23"
+      }
+    ],
+    "06424710060000560": [
+      {
+        "permitNumber": "BPQ-2026-03034",
+        "parcelId": "06424710060000560",
+        "address": "3095  Canterbury Dr   Boca Raton FL 33434",
+        "city": "Boca Raton",
+        "type": "Window/Door/Shutter - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
+        "subtype": "Window/ door/ shutter ",
+        "description": "replace 1 garage door 18x7",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-20",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/bfe61544-b7d1-49a4-b10f-afb5aea78c2b"
+      }
+    ],
+    "06434730400050060": [
+      {
+        "permitNumber": "BPQ-2026-03033",
+        "parcelId": "06434730400050060",
+        "address": "434 SW 15th Dr   Boca Raton FL 33432",
+        "city": "Boca Raton",
+        "type": "Window/Door/Shutter - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
+        "subtype": "Window/ door/ shutter ",
+        "description": "replace 1 garage door 16'2x7",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-20",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/b2e0d470-d085-42e6-8d88-ffad3cb2310b"
+      }
+    ],
+    "06434730140190161": [
+      {
+        "permitNumber": "BPC-2026-02416",
+        "parcelId": "06434730140190161",
+        "address": "1374 SW Mulberry Way   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "Natural/ Lp Gas Piping/ Plumbing Fixtures",
+        "subtype": "Natural and LP Gas",
+        "description": "Stallone 250 gallon tank underground. Run line to generator.",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-20",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/92a17747-bc6b-4319-a2e9-a4d4e3510642"
+      },
+      {
+        "permitNumber": "BPR-2026-02630",
+        "parcelId": "06434730140190161",
+        "address": "1374 SW Mulberry Way   Boca Raton FL 33486",
+        "city": "Boca Raton",
+        "type": "New Standby Generator Residential",
+        "subtype": "Emergency Standby Generator",
+        "description": "-26KW Generac installation",
+        "status": "In Review",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-09-24",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/d14b82dd-1fa9-4198-8f56-b4db8ad585a2"
       }
     ],
     "06434732020080020": [
@@ -32481,7 +32579,7 @@
         "appliedDate": "2026-11-13",
         "issuedDate": "2026-11-19",
         "finalDate": null,
-        "expirationDate": "2027-05-18",
+        "expirationDate": "2027-06-18",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/a13b0168-e211-4b03-b642-6dc86400666b"
       }
     ],
@@ -34265,7 +34363,7 @@
         "appliedDate": "2026-11-11",
         "issuedDate": "2026-11-13",
         "finalDate": null,
-        "expirationDate": "2027-05-12",
+        "expirationDate": "2027-06-18",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/af5db6d5-231b-4b4f-bb5c-070a78d8a961"
       }
     ],
@@ -34285,7 +34383,7 @@
         "appliedDate": "2026-11-11",
         "issuedDate": "2026-11-13",
         "finalDate": null,
-        "expirationDate": "2027-05-12",
+        "expirationDate": "2027-06-18",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/ac18b12c-07f3-4e0d-958f-694b8e550029"
       }
     ],
@@ -36231,7 +36329,7 @@
         "appliedDate": "2026-11-09",
         "issuedDate": "2026-11-12",
         "finalDate": null,
-        "expirationDate": "2027-05-11",
+        "expirationDate": "2027-06-18",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/24afd818-df3c-4f48-a5f8-a8e1016f8db6"
       }
     ],
@@ -36501,7 +36599,7 @@
         "appliedDate": "2026-11-09",
         "issuedDate": "2026-11-10",
         "finalDate": null,
-        "expirationDate": "2027-05-09",
+        "expirationDate": "2027-06-18",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/61edbc60-3e1b-4e02-93e3-2e480ca6b049"
       },
       {
@@ -36579,7 +36677,7 @@
         "appliedDate": "2026-11-09",
         "issuedDate": "2026-11-10",
         "finalDate": null,
-        "expirationDate": "2027-05-09",
+        "expirationDate": "2027-06-18",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/50792c6b-bd35-44b3-a7f5-67ed0ac5e507"
       }
     ],
@@ -37927,24 +38025,6 @@
         "finalDate": null,
         "expirationDate": "2027-06-07",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/7e9700a9-ae11-4ac5-bd69-de61af05fa47"
-      },
-      {
-        "permitNumber": "BPQ-2026-02098",
-        "parcelId": "06434707030050020",
-        "address": "546 NW 46th St   Boca Raton FL 33431",
-        "city": "Boca Raton",
-        "type": "Window/Door/Shutter - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
-        "subtype": "Window/ door/ shutter ",
-        "description": "REPLACEMENT OF 3 DOORS W/IMPACT SIZE FOR SIZE",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-02",
-        "issuedDate": "2026-09-03",
-        "finalDate": null,
-        "expirationDate": "2027-03-02",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/8c83c315-8c11-4381-8186-e83729ab8248"
       }
     ],
     "06434730100200080": [
@@ -46115,24 +46195,6 @@
         "finalDate": null,
         "expirationDate": "2027-04-28",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/46333f81-812e-4bd8-81ff-bcf4177c2195"
-      },
-      {
-        "permitNumber": "000512-2026",
-        "parcelId": "06434720300030020",
-        "address": "511  Golden Harbour Dr   Boca Raton FL 33432",
-        "city": "Boca Raton",
-        "type": "Trade Permits - Natural and LP Gas",
-        "subtype": "Natural and LP Gas",
-        "description": "NEW SFR",
-        "status": "Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-02",
-        "issuedDate": "2026-12-02",
-        "finalDate": null,
-        "expirationDate": "2027-05-31",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/9a50686a-50da-4bb9-b96e-f94dd3161c83"
       }
     ],
     "06424723190150030": [
@@ -63711,26 +63773,6 @@
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/9e6364e7-ba0e-496b-be1c-53867850de30"
       }
     ],
-    "06434730140190161": [
-      {
-        "permitNumber": "BPR-2026-02630",
-        "parcelId": "06434730140190161",
-        "address": "1374 SW Mulberry Way   Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "New Standby Generator Residential",
-        "subtype": "Emergency Standby Generator",
-        "description": "-26KW Generac installation",
-        "status": "In Review",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-24",
-        "issuedDate": null,
-        "finalDate": null,
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/d14b82dd-1fa9-4198-8f56-b4db8ad585a2"
-      }
-    ],
     "06424704230000340": [
       {
         "permitNumber": "BPQ-2026-02264",
@@ -73903,26 +73945,6 @@
         "finalDate": null,
         "expirationDate": "2027-04-18",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/350ac3ad-99ea-4d0f-a9e4-175e8615b12c"
-      }
-    ],
-    "06424725030100130": [
-      {
-        "permitNumber": "BPQ-2026-02097",
-        "parcelId": "06424725030100130",
-        "address": "1177 SW 7th St   Boca Raton FL 33486",
-        "city": "Boca Raton",
-        "type": "Re-Roof - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
-        "subtype": "Re-roof ",
-        "description": "Reroof Flat only",
-        "status": "Complete",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-02",
-        "issuedDate": "2026-10-30",
-        "finalDate": "2026-11-16",
-        "expirationDate": "2027-05-17",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/db19acc6-9eee-4ae7-81a1-8a03a5e94a10"
       }
     ]
   }
