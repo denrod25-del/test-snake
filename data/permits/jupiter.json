@@ -1,12 +1,144 @@
 {
   "county": "Jupiter",
   "slug": "jupiter",
-  "generated": "2026-12-24T07:46:20Z",
+  "generated": "2026-12-25T07:46:11Z",
   "source": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "portalUrl": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov self-hosted; tenant JupiterFLProd)",
   "permitCount": 4000,
   "permitsByParcel": {
+    "30434105200004410": [
+      {
+        "permitNumber": "26-099777-ELEC-C",
+        "parcelId": "30434105200004410",
+        "address": "4410  FAIRWAY DR N JUPITER FL 33477",
+        "city": "JUPITER",
+        "type": "Commercial Electrical",
+        "subtype": "Electrical",
+        "description": "Straight swap of existing 125 amp electrical subpanel in garage. Straight swap of rusted non-fusible disconnect switch for air compressor, 30 amp 240 volt.",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-24",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/8805808e-9813-414b-976e-b7ddae1a100c"
+      },
+      {
+        "permitNumber": "26-099620-ELECR-R",
+        "parcelId": "30434105200004410",
+        "address": "4410 FAIRWAY DR N JUPITER FL 33477",
+        "city": "JUPITER",
+        "type": "Residential Electrical",
+        "subtype": "Electrical",
+        "description": "INCORRECT PERMIT TYPE - NEEDS COMMERCIAL APP - Straight swap of existing 125 amp electrical subpanel in garage. Straight swap of rusted non-fusible disconnect switch for air compressor, 30 amp 240 volt.",
+        "status": "99 - Closed - Cancelled",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-15",
+        "issuedDate": null,
+        "finalDate": "2026-12-16",
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/d759c9de-08d7-4d14-9aca-6bfe4bc7ea67"
+      }
+    ],
+    "30424102530012010": [
+      {
+        "permitNumber": "26-099770-AC",
+        "parcelId": "30424102530012010",
+        "address": "1015 W INDIANTOWN RD  Unit: 201 JUPITER FL 33458",
+        "city": "JUPITER",
+        "type": "A/C Changeout",
+        "subtype": "Change Out",
+        "description": "ac change out for 3.5 ton ac system",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-24",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/dfa3a3ba-50a6-47c0-88e2-944814b00af9"
+      }
+    ],
+    "30424036040110081": [
+      {
+        "permitNumber": "26-010145-ROOF-R",
+        "parcelId": "30424036040110081",
+        "address": "244 W RIVERSIDE DR  JUPITER FL 33469",
+        "city": "JUPITER",
+        "type": "Residential Roof New (Sub)",
+        "subtype": "No Fee Sub-Permit",
+        "description": "INSTALL NEW POLYGLASS POLYSTICK  ON FLAT (3 SQUARES) 3-PLY AND SLOPE 5/12 (3.5 SQUARES).",
+        "status": "10 - Received JCDS",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-24",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/45bf79a5-afbe-45e6-a5f4-37532ca108ed"
+      },
+      {
+        "permitNumber": "26-098840-GASR",
+        "parcelId": "30424036040110081",
+        "address": "244 W RIVERSIDE DR  JUPITER FL 33469",
+        "city": "JUPITER",
+        "type": "Residential Gas Lines",
+        "subtype": "Gas Lines",
+        "description": "*** MASTER PERMIT 26-093345-BLDR *** relocate stove and grill gas line",
+        "status": "70 - Issued",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-10-30",
+        "issuedDate": "2026-11-06",
+        "finalDate": null,
+        "expirationDate": "2027-05-10",
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/2f8a3585-fa56-443b-818e-0031527a604b"
+      },
+      {
+        "permitNumber": "26-098788-ELECR-R",
+        "parcelId": "30424036040110081",
+        "address": "244 W RIVERSIDE DR JUPITER FL 33469",
+        "city": "JUPITER",
+        "type": "Residential Electrical Sub Permit",
+        "subtype": "No Fee Sub-Permit",
+        "description": "Addition (640sf) for a roofed \"outdoor kitchen\" and renovation/alteration (1200sf) of existing family room and main kitchen.\n(MASTER 26-093345-BLDR)",
+        "status": "70 - Issued",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-10-27",
+        "issuedDate": "2026-10-28",
+        "finalDate": null,
+        "expirationDate": "2027-04-27",
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/427adfb7-ca06-43af-a58c-404562bc8cd0"
+      },
+      {
+        "permitNumber": "26-098348-MECHR",
+        "parcelId": "30424036040110081",
+        "address": "244 W RIVERSIDE DR JUPITER FL 33469",
+        "city": "JUPITER",
+        "type": "Residential Mechanical Sub Permit",
+        "subtype": "No Fee Sub-Permit",
+        "description": "*** MASTER PERMIT #26-093345-BLDR **** Addition (640sf) for a roofed \"outdoor kitchen\" and renovation/alteration (1200sf) of existing family room and main kitchen.",
+        "status": "70 - Issued",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-10-02",
+        "issuedDate": "2026-10-26",
+        "finalDate": null,
+        "expirationDate": "2027-05-03",
+        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/cdf76937-db15-4ed5-96dc-0bc8a99140ba"
+      }
+    ],
     "30424110220000610": [
       {
         "permitNumber": "26-099769-BLDR",
@@ -3847,24 +3979,6 @@
         "finalDate": "2026-10-15",
         "expirationDate": "2027-04-12",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/b6c95875-0b7c-417e-bc68-a2be4ff9c06b"
-      },
-      {
-        "permitNumber": "26-096145-COMM",
-        "parcelId": "30424124030000060",
-        "address": "5440 MILITARY TRL Unit: 17 JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Alteration",
-        "subtype": "Alteration",
-        "description": "INCORRECT PERMIT TYPE:  SEE 26-096377-MECHC  Install new 4ft hood system for 6 burner stove.  Existing curbs will be used for exhaust and supply fan.\nApprox 1 story with fire suppression on another permit",
-        "status": "99 - Closed - Cancelled",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": null,
-        "finalDate": "2026-07-14",
-        "expirationDate": null,
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/cf0ab861-2757-4884-9662-a301aa3b2691"
       }
     ],
     "30434116080044050": [
@@ -5793,26 +5907,6 @@
         "finalDate": null,
         "expirationDate": "2027-06-16",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/3ef38d54-4898-4e08-86b6-e34285008282"
-      }
-    ],
-    "30434105200004410": [
-      {
-        "permitNumber": "26-099620-ELECR-R",
-        "parcelId": "30434105200004410",
-        "address": "4410 FAIRWAY DR N JUPITER FL 33477",
-        "city": "JUPITER",
-        "type": "Residential Electrical",
-        "subtype": "Electrical",
-        "description": "INCORRECT PERMIT TYPE - NEEDS COMMERCIAL APP - Straight swap of existing 125 amp electrical subpanel in garage. Straight swap of rusted non-fusible disconnect switch for air compressor, 30 amp 240 volt.",
-        "status": "99 - Closed - Cancelled",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-12-15",
-        "issuedDate": null,
-        "finalDate": "2026-12-16",
-        "expirationDate": null,
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/d759c9de-08d7-4d14-9aca-6bfe4bc7ea67"
       }
     ],
     "30424103050000200": [
@@ -27321,24 +27415,6 @@
         "finalDate": null,
         "expirationDate": "2027-06-21",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/2600bdda-3ebf-4f64-903c-02e212bf4e31"
-      },
-      {
-        "permitNumber": "26-096142-BLDR",
-        "parcelId": "30424110340001230",
-        "address": "252  BRIER CIR  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Windows, Doors, Garage Doors",
-        "subtype": "Windows, Doors, Garage Doors",
-        "description": "replace 1 sgd",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-06",
-        "finalDate": "2026-08-24",
-        "expirationDate": "2027-02-17",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/2b750438-9b79-4ddb-bb05-78980db90854"
       }
     ],
     "30424110020002200": [
@@ -27871,62 +27947,6 @@
         "finalDate": "2026-11-02",
         "expirationDate": null,
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/7a622015-c32f-406f-8a65-38f8f66d779b"
-      }
-    ],
-    "30424036040110081": [
-      {
-        "permitNumber": "26-098840-GASR",
-        "parcelId": "30424036040110081",
-        "address": "244 W RIVERSIDE DR  JUPITER FL 33469",
-        "city": "JUPITER",
-        "type": "Residential Gas Lines",
-        "subtype": "Gas Lines",
-        "description": "*** MASTER PERMIT 26-093345-BLDR *** relocate stove and grill gas line",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-10-30",
-        "issuedDate": "2026-11-06",
-        "finalDate": null,
-        "expirationDate": "2027-05-10",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/2f8a3585-fa56-443b-818e-0031527a604b"
-      },
-      {
-        "permitNumber": "26-098788-ELECR-R",
-        "parcelId": "30424036040110081",
-        "address": "244 W RIVERSIDE DR JUPITER FL 33469",
-        "city": "JUPITER",
-        "type": "Residential Electrical Sub Permit",
-        "subtype": "No Fee Sub-Permit",
-        "description": "Addition (640sf) for a roofed \"outdoor kitchen\" and renovation/alteration (1200sf) of existing family room and main kitchen.\n(MASTER 26-093345-BLDR)",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-10-27",
-        "issuedDate": "2026-10-28",
-        "finalDate": null,
-        "expirationDate": "2027-04-27",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/427adfb7-ca06-43af-a58c-404562bc8cd0"
-      },
-      {
-        "permitNumber": "26-098348-MECHR",
-        "parcelId": "30424036040110081",
-        "address": "244 W RIVERSIDE DR JUPITER FL 33469",
-        "city": "JUPITER",
-        "type": "Residential Mechanical Sub Permit",
-        "subtype": "No Fee Sub-Permit",
-        "description": "*** MASTER PERMIT #26-093345-BLDR **** Addition (640sf) for a roofed \"outdoor kitchen\" and renovation/alteration (1200sf) of existing family room and main kitchen.",
-        "status": "70 - Issued",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-10-02",
-        "issuedDate": "2026-10-26",
-        "finalDate": null,
-        "expirationDate": "2027-05-03",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/cdf76937-db15-4ed5-96dc-0bc8a99140ba"
       }
     ],
     "30424103050000940": [
@@ -64001,42 +64021,6 @@
         "finalDate": "2026-07-13",
         "expirationDate": null,
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/82baa7dc-de4d-4641-a8bd-331904c33cac"
-      },
-      {
-        "permitNumber": "26-096139-MECHC",
-        "parcelId": "30424114010130020",
-        "address": "1501 FREDERICK SMALL RD Unit: C JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Mechanical",
-        "subtype": "Mechanical",
-        "description": "Existing Fire Suppression System on Residential Range Hood (MASTER 25-091832-COMM)",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-23",
-        "finalDate": "2026-08-17",
-        "expirationDate": "2027-02-10",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/7624cd29-16ca-40f4-8172-70db6cd21f71"
-      },
-      {
-        "permitNumber": "26-096138-MECHC",
-        "parcelId": "30424114010130020",
-        "address": "1501 FREDERICK SMALL RD Unit: C JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Mechanical",
-        "subtype": "Mechanical",
-        "description": "Replace Range Hood with same model on existing Modular Building (MASTER 25-091832-COMM)",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-23",
-        "finalDate": "2026-07-29",
-        "expirationDate": "2027-01-25",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/dd0783c1-9aa9-4eb1-8d59-1cd03e8129f9"
       }
     ],
     "30434108100070110": [
@@ -76539,106 +76523,6 @@
         "finalDate": "2026-09-03",
         "expirationDate": "2027-03-01",
         "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/b3d8d5d3-3911-4e71-8e24-fa547e2533b7"
-      }
-    ],
-    "30424102520011010": [
-      {
-        "permitNumber": "26-096146-WHEAT",
-        "parcelId": "30424102520011010",
-        "address": "1232 W INDIANTOWN RD  Unit: 101 JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Water Heater Replacement",
-        "subtype": "Replacement",
-        "description": "28GAL ELECTRIC WATER HEATER REPLACEMENT",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-02",
-        "finalDate": "2026-09-03",
-        "expirationDate": "2027-03-01",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/4a5728a6-cad4-4728-860a-e259010cfc69"
-      }
-    ],
-    "30424032010001310": [
-      {
-        "permitNumber": "26-096144-BLDR",
-        "parcelId": "30424032010001310",
-        "address": "320  RUDDER CAY WAY  JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Windows, Doors, Garage Doors",
-        "subtype": "Windows, Doors, Garage Doors",
-        "description": "REPLACE 1 DOOR",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-06",
-        "finalDate": "2026-09-18",
-        "expirationDate": "2027-03-16",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/7141b37f-3184-485e-84ba-c78b267818e3"
-      }
-    ],
-    "30434107200003200": [
-      {
-        "permitNumber": "26-096143-BLDR",
-        "parcelId": "30434107200003200",
-        "address": "320  SPYGLASS WAY  JUPITER FL 33477",
-        "city": "JUPITER",
-        "type": "Residential Windows, Doors, Garage Doors",
-        "subtype": "Windows, Doors, Garage Doors",
-        "description": "REPLACE 4 DOORS AND 10 WINDOWS",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-06",
-        "finalDate": "2026-10-09",
-        "expirationDate": "2027-04-06",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/dc71ba5c-2bb5-4a51-868a-73cfa925d55d"
-      }
-    ],
-    "30424111020000270": [
-      {
-        "permitNumber": "26-096141-BLDR",
-        "parcelId": "30424111020000270",
-        "address": "116 NOCOSSA CIR JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Residential Windows, Doors, Garage Doors",
-        "subtype": "Windows, Doors, Garage Doors",
-        "description": "WINDOW DOOR REPLACEMENT - LIKE FOR LIKE \n",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-17",
-        "finalDate": "2026-09-17",
-        "expirationDate": "2027-03-15",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/56c9c01f-cb3a-4db7-b9db-5d610b98bb8f"
-      }
-    ],
-    "30424113041200220": [
-      {
-        "permitNumber": "26-096140-ELEC-C",
-        "parcelId": "30424113041200220",
-        "address": "87 VILLAGE CLUBHOUSE CIR JUPITER FL 33458",
-        "city": "JUPITER",
-        "type": "Commercial Electrical",
-        "subtype": "Electrical",
-        "description": "Emergency Repair: Remove damaged meter, replacing isn't needed as there is a CT meter at the transformer and Admirals was being double charged.",
-        "status": "99 - Closed - JCDS",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-07-01",
-        "issuedDate": "2026-07-08",
-        "finalDate": "2026-07-14",
-        "expirationDate": "2027-01-11",
-        "url": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/permit/ccf3ca62-3a45-4d01-8199-ad83d32a721a"
       }
     ]
   }
