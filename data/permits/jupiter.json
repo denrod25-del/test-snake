@@ -1,7 +1,7 @@
 {
   "county": "Jupiter",
   "slug": "jupiter",
-  "generated": "2026-12-25T07:46:11Z",
+  "generated": "2026-12-26T07:46:46Z",
   "source": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "portalUrl": "https://cds.jupiter.fl.us/EnerGov_Prod/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov self-hosted; tenant JupiterFLProd)",

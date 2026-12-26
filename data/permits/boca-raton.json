@@ -1,7 +1,7 @@
 {
   "county": "Boca Raton",
   "slug": "boca-raton",
-  "generated": "2026-12-25T07:37:53Z",
+  "generated": "2026-12-26T07:37:56Z",
   "source": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "portalUrl": "https://bocaratonfl-energovpub.tylerhost.net/Apps/SelfService#/home",
   "scope": "Every permit applied in the last 90 days (live Tyler EnerGov 'Boca eHub' \u2014 no contractor/valuation in public API)",
@@ -25,6 +25,46 @@
         "finalDate": null,
         "expirationDate": "2027-04-19",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/6d00a231-bd8e-4356-9b77-9458332f6a3b"
+      }
+    ],
+    "06434707100010000": [
+      {
+        "permitNumber": "BPC-2026-02458",
+        "parcelId": "06434707100010000",
+        "address": "3480 NW 5th Ave   Boca Raton FL 33431",
+        "city": "Boca Raton",
+        "type": "Fence/ Site Wall",
+        "subtype": "Fence/Wall/ Gate",
+        "description": "Fence wall as shown",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-25",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/247a4a1d-7742-4f26-be20-9c64fe757ccb"
+      }
+    ],
+    "06434706030030000": [
+      {
+        "permitNumber": "BPC-2026-02457",
+        "parcelId": "06434706030030000",
+        "address": "701  Park of Commerce Blvd   Boca Raton FL 33487",
+        "city": "Boca Raton",
+        "type": "Interior and Exterior Work - Building (Commercial)",
+        "subtype": "Interior and Exterior Work",
+        "description": "INTERIOR ALTERATION AND CHANGE OF OCCUPANCY OF AN EXISTING TENANT SPACE TO ACCOMMODATE OPTICAL\nMANUFACTURING, PROCESSING, ASSOCIATED BUSINESS OFFICES AND EMPLOYEE SUPPORT FACILITIES. WORK INCLUDES INTERIOR PARTITIONS, RELOCATION OF EMPLOYEE LUNCHROOM, CEILING MODIFICATIONS AND ASSOCIATED\nMECHANICAL, ELECTRICAL, PLUMBING AND FIRE PROTECTION SYSTEM MODIFICATIONS.",
+        "status": "Submitted - Online",
+        "applicantName": null,
+        "contractor": null,
+        "valuation": null,
+        "appliedDate": "2026-12-25",
+        "issuedDate": null,
+        "finalDate": null,
+        "expirationDate": null,
+        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/61fff20f-18ab-422d-967f-fd9553678220"
       }
     ],
     "06424702210000851": [
@@ -60337,24 +60377,6 @@
         "finalDate": "2026-10-07",
         "expirationDate": null,
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/cf86d049-c8cd-4d63-b26b-31541e811ce5"
-      },
-      {
-        "permitNumber": "BPM-2026-02414",
-        "parcelId": "06424722210060020",
-        "address": "6533  Las Flores Dr   Boca Raton FL 33433",
-        "city": "Boca Raton",
-        "type": "Screen/ Enclosure Multifamily",
-        "subtype": "Screen enclosure",
-        "description": "Screen enclosure w/ 12\" X 12\" footer",
-        "status": "Revision Review",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-09",
-        "issuedDate": "2026-09-14",
-        "finalDate": null,
-        "expirationDate": "2027-06-08",
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/f7ea0ce6-9bb0-460c-b6f6-f38329a66922"
       }
     ],
     "06424725010070200": [
@@ -73897,26 +73919,6 @@
         "finalDate": "2026-12-09",
         "expirationDate": "2027-06-07",
         "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/64ecc1d8-ae7a-48cd-90ab-22c31c7fe8ac"
-      }
-    ],
-    "06434728010000430": [
-      {
-        "permitNumber": "BPQ-2026-02143",
-        "parcelId": "06434728010000430",
-        "address": "50 SE Olive Way   Boca Raton FL 33432",
-        "city": "Boca Raton",
-        "type": "Re-Roof - Building (SINGLE FAMILY RESIDENTIAL ONLY)",
-        "subtype": "Re-roof ",
-        "description": "31sq TPO w/ tapered iso (first floor) reroof and 7sq TPO w/ 1\" insulation on new addition 2nd floor",
-        "status": "Withdrawn",
-        "applicantName": null,
-        "contractor": null,
-        "valuation": null,
-        "appliedDate": "2026-09-09",
-        "issuedDate": null,
-        "finalDate": "2026-09-09",
-        "expirationDate": null,
-        "url": "https://bocaratonfl-energovpub.tylerhost.net/apps/SelfService#/permit/963a22cd-49ae-4b63-8193-3f377c1507ef"
       }
     ]
   }
